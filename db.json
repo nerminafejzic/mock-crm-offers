@@ -1,0 +1,19 @@
+{
+  "result": [
+    {
+      "Id": 1,
+      "SubjectText": "Prioritet7",
+      "Priority": 7,
+      "TemplateType": "Carousel",
+      "MainImage": "https://www.addiko.com/nl_images/viber/eBank_banner.png"
+    },
+    {
+      "Id": 1,
+      "SubjectText": "Prioritet10",
+      "Priority": 10,
+      "TemplateType": "Popup",
+      "MainImage": "https://www.addiko.com/nl_images/viber/eBank_banner.png"
+    }
+  ],
+  "hasMore": false
+}
